@@ -70,6 +70,8 @@ Record the source, date, sample size and patterns in this review. Do not write p
 Score across 5 criteria, each 1 to 10. Separate editorial judgement from measured historical comparisons. If neither a voice profile nor confirmed author samples exist, mark Voice match unavailable and report the total over 40; otherwise use 50. No numerical total implies predicted performance.
 
 ### Hook strength (1 to 10)
+For a series, read the hook as a new reader who has not seen earlier parts. Flag any missing context or unsupported promise.
+
 
 Compare the draft's opening line to the hook types in the top 10%.
 - Does it use a hook type that historically performs for this author?

@@ -102,6 +102,7 @@ Write the post following these rules:
 - Match the sentence length and paragraph rhythm from voice.md
 - Avoid every banned word, structure, and pattern listed in voice.md's absence section
 - Use the hook pattern that fits the chosen angle
+- For a series, make each hook understandable without earlier parts. Lead with the outcome and a specific number only when the source supports it.
 - End with the CTA style from voice.md
 
 Output the post inside a plain code block:
