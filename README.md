@@ -4,7 +4,7 @@
 
 # Social Media Skills for AI Agents
 
-17 standalone public skills for **Codex and Claude**: user voice, LinkedIn writing, research, analytics, Reel scripting and Gemini image prompts. This repository is a public toolkit, not the complete private LinkedIn AI OS, its Figma production pipeline, or the maintainer's accounts and configuration.
+18 standalone public skills for **Codex and Claude**: user voice, LinkedIn writing, research, analytics, Reel scripting, Gemini image prompts and publishing. This repository is a public toolkit, not the complete private LinkedIn AI OS, its Figma production pipeline, or the maintainer's accounts and configuration.
 
 Built by [Charlie Hills](https://charliehills.substack.com). Subscribe to the [MarTech AI newsletter](https://charliehills.substack.com) for weekly breakdowns of how this system works in practice.
 
@@ -71,6 +71,7 @@ See each skill's `SKILL.md` for trigger phrases, inputs, and dependencies.
 | [gemini-carousel](skills/gemini-carousel/) | Create a carousel brief and per-slide Gemini prompts with an approval gate. |
 | [quote-post](skills/quote-post/) | Draft original quotes and a Gemini prompt for the selected reference style. |
 | [analytics-dashboard](skills/analytics-dashboard/) | LinkedIn Analytics export to interactive React dashboard plus 5 data-backed recommendations. |
+| [post-publisher](skills/post-publisher/) | Publish or schedule the finished post to LinkedIn, Instagram, X, Threads, TikTok, YouTube and more in one call via Upload-Post. Previews the payload, waits for approval, reports per platform. |
 <!-- SKILLS:END -->
 
 ## Installation
@@ -81,7 +82,7 @@ In Codex, ask:
 
 > Use skill-installer to install voice-builder and post-writer from charlie947/social-media-skills, paths skills/voice-builder and skills/post-writer.
 
-Install any of the 17 named folders the same way. The existing installer refuses an existing destination. Continue in a fresh task/turn, confirm the skill appears in the available skills and check its loaded path before use. Installation does not run onboarding or transfer accounts.
+Install any of the 18 named folders the same way. The existing installer refuses an existing destination. Continue in a fresh task/turn, confirm the skill appears in the available skills and check its loaded path before use. Installation does not run onboarding or transfer accounts.
 
 ### Codex: project-local copy
 
@@ -150,6 +151,7 @@ Once installed, ask Codex or Claude to help with content tasks and it will pick 
 "Turn this outlier Reel into a script" → reels-scripting
 "I need a thumbnail for 'How I fired my team'" → youtube-thumbnail
 "Write me a pinned comment" → pinned-comment
+"Publish this" or "schedule this for Monday" → post-publisher
 ```
 
 ## Skill Categories
@@ -183,6 +185,9 @@ Once installed, ask Codex or Claude to help with content tasks and it will pick 
 ### Analytics
 - `analytics-dashboard` — LinkedIn export to dashboard + 5 recommendations
 
+### Publishing
+- `post-publisher` — publish or schedule the approved post through Upload-Post, with a preview and approval gate
+
 ## Capabilities and completion states
 
 Only connect integrations required for the selected workflow. Credentials belong in your own account or local environment, never in this repository or chat output. Existing connections must be preserved.
@@ -196,6 +201,7 @@ Only connect integrations required for the selected workflow. Credentials belong
 | Gemini visual skills | No integration needed to draft prompts; Gemini image access needed to generate them | Prompt-ready only, with generation and image inspection pending |
 | HTML graphic | Browser screenshot/export or an existing renderer | Editable HTML with render/inspection pending |
 | Analytics | User's export and spreadsheet reader; React/Recharts runtime for interactive preview | Computed analysis and source, with interactive preview pending |
+| Publishing | Upload-Post API key (`UPLOAD_POST_API_KEY`, optional `UPLOAD_POST_PROFILE`) with the target accounts connected | Post text and media stay ready to publish by hand; nothing is sent |
 
 The image skills keep their Gemini prompt contracts. They do not include a Figma production system or animated carousel covers. `graphic-designer` also supports editable HTML. Actual rendered images must be opened and inspected at full and feed size before being called visually reviewed. For a carousel, inspect every slide. A prompt, connected account or passing static check is not that proof.
 
