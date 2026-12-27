@@ -8,6 +8,8 @@
 
 Built by [Charlie Hills](https://charliehills.substack.com). Subscribe to the [MarTech AI newsletter](https://charliehills.substack.com) for weekly breakdowns of how this system works in practice.
 
+Find more free Claude skills in my [Claude skills library](https://charliehills.ai/skills), sorted by job.
+
 **Contributions welcome.** Found a way to improve a skill? [Open a PR](https://github.com/charlie947/social-media-skills/pulls). Run into a problem? [Open an issue](https://github.com/charlie947/social-media-skills/issues).
 
 ## What are Skills?
