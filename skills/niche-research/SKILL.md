@@ -26,6 +26,10 @@ Browser feed access and indexed web search are different evidence surfaces. If f
 
 Never scrape comments or replies on any platform. Read original post bodies and article text only. Aggregate engagement counts may be recorded when visible. Do not enable comment collection through an actor option.
 
+### Optional Apify routes
+
+If the user chooses Apify and an authorised Apify connection is available, read `references/apify-public-posts.md` before Step 2. It describes optional routes for public Reddit posts, public X posts and dated news articles. These routes search public posts and articles. They do not scan the personalised Reddit or X feeds, so label that missing feed coverage. They are not required. Keep the browser and web search routes and the supplied-source fallback. Collect posts and articles only, never comments or replies.
+
 ## Step 1. Gather the niche
 
 Call AskUserQuestion:
