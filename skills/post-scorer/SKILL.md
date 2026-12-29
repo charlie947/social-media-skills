@@ -110,6 +110,8 @@ Based on their data:
 - Are there any red flags: banned words listed in voice.md's absence patterns, generic phrases, corporate tone?
 - Is it the right length compared to their top performers?
 
+For a requested guide workflow, check that the linked step uses the guide and each requested step keeps its source rationale. Flag a link-only step or an omitted item.
+
 ## Step 5. Output the scorecard
 
 Output in a code block:
