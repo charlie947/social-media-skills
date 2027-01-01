@@ -117,6 +117,8 @@ Before presenting the draft, review it in the running assistant against the supp
 
 When the user requests a guide workflow, link the supplied guide at the first step that uses it and name the action it enables. Preserve the source's reason for each requested step.
 
+**Prose captions:** Open on a supported result or observation, attributed to the author or source as appropriate. Explain the point before any list. Include a limit only when the evidence supports it, and one useful next action when the requested format calls for it. Follow the author's voice and retain every requested roster or step.
+
 ## Step 4. Iterate
 
 Ask the user:
