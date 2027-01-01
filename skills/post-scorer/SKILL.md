@@ -65,7 +65,10 @@ When performance data is available, run this analysis before scoring:
 
 Record the source, date, sample size and patterns in this review. Do not write persistent memory unless requested. Unknown counts are missing, not zero; say when the sample is too small or selected to support a performance comparison.
 
+
 ## Step 4. Score the post
+
+For prose captions, check that the body explains the opening without relying on the link. Flag invented experience, unsupported limits and competing actions. Respect requested rosters and steps. Score against the selected author's evidence; do not infer reach.
 
 Score across 5 criteria, each 1 to 10. Separate editorial judgement from measured historical comparisons. If neither a voice profile nor confirmed author samples exist, mark Voice match unavailable and report the total over 40; otherwise use 50. No numerical total implies predicted performance.
 
