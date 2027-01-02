@@ -8,7 +8,7 @@
     {
       "name": "social-media-skills",
       "source": ".",
-      "description": "17 standalone social media skills for Codex and Claude, covering user voice, LinkedIn, Reel scripting, Gemini image prompts, analytics and community.",
+      "description": "18 standalone social media skills for Codex and Claude, covering user voice, LinkedIn, Reel scripting, Gemini image prompts, analytics, community and publishing.",
       "version": "1.1.0",
       "metadata": {
         "categories": [
@@ -17,7 +17,8 @@
           "reels",
           "youtube",
           "analytics",
-          "community"
+          "community",
+          "publishing"
         ],
         "tags": [
           "content creation",
